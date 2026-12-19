@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphones",
+    "icon": "phone",
+    "count": 4
+  },
+  {
+    "id": 2,
+    "name": "Laptops",
+    "icon": "laptop",
+    "count": 3
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "icon": "headphones",
+    "count": 3
+  },
+  {
+    "id": 4,
+    "name": "Smartwatches",
+    "icon": "watch",
+    "count": 2
+  }
+]

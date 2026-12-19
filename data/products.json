@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 64900,
+    "mrp": 79900,
+    "rating": 4.6,
+    "image": "iphone15.jpg",
+    "features": [
+      "128GB",
+      "5G",
+      "OLED Display",
+      "48MP Camera"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Galaxy S24",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 62999,
+    "mrp": 79999,
+    "rating": 4.5,
+    "image": "galaxys24.jpg",
+    "features": [
+      "256GB",
+      "5G",
+      "AMOLED 120Hz",
+      "50MP Camera"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "OnePlus 12R",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "price": 39999,
+    "mrp": 42999,
+    "rating": 4.4,
+    "image": "oneplus12r.jpg",
+    "features": [
+      "256GB",
+      "5G",
+      "AMOLED 120Hz",
+      "5500mAh Battery"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Redmi Note 13 Pro",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "price": 23999,
+    "mrp": 28999,
+    "rating": 4.2,
+    "image": "redminote13pro.jpg",
+    "features": [
+      "128GB",
+      "5G",
+      "AMOLED 120Hz",
+      "200MP Camera"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "MacBook Air M2",
+    "brand": "Apple",
+    "category": "Laptops",
+    "price": 94900,
+    "mrp": 114900,
+    "rating": 4.7,
+    "image": "macbookairm2.jpg",
+    "features": [
+      "8GB RAM",
+      "256GB SSD",
+      "13.6in Display",
+      "18h Battery"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "Laptops",
+    "price": 98000,
+    "mrp": 119000,
+    "rating": 4.3,
+    "image": "dellxps13.jpg",
+    "features": [
+      "16GB RAM",
+      "512GB SSD",
+      "13.4in Display",
+      "12h Battery"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "Laptops",
+    "price": 56990,
+    "mrp": 68990,
+    "rating": 4.1,
+    "image": "hppavilion15.jpg",
+    "features": [
+      "16GB RAM",
+      "512GB SSD",
+      "15.6in Display",
+      "8h Battery"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones",
+    "price": 29990,
+    "mrp": 34990,
+    "rating": 4.7,
+    "image": "sonywh-1000xm5.jpg",
+    "features": [
+      "Noise Cancelling",
+      "30h Battery",
+      "Bluetooth 5.2"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bose QC 45",
+    "brand": "Bose",
+    "category": "Headphones",
+    "price": 26900,
+    "mrp": 32900,
+    "rating": 4.5,
+    "image": "boseqc45.jpg",
+    "features": [
+      "Noise Cancelling",
+      "24h Battery",
+      "Bluetooth 5.1"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "boAt Rockerz 450",
+    "brand": "boAt",
+    "category": "Headphones",
+    "price": 1499,
+    "mrp": 3990,
+    "rating": 4.0,
+    "image": "boatrockerz450.jpg",
+    "features": [
+      "15h Battery",
+      "Bluetooth 5.0",
+      "40mm Drivers"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Apple Watch SE",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "price": 29900,
+    "mrp": 32900,
+    "rating": 4.5,
+    "image": "applewatchse.jpg",
+    "features": [
+      "GPS",
+      "Retina Display",
+      "Heart Rate",
+      "18h Battery"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Galaxy Watch 6",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "price": 24999,
+    "mrp": 32999,
+    "rating": 4.3,
+    "image": "galaxywatch6.jpg",
+    "features": [
+      "GPS",
+      "AMOLED Display",
+      "Heart Rate",
+      "40h Battery"
+    ]
+  }
+]

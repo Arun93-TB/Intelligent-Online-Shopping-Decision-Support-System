@@ -1,0 +1,422 @@
+{
+  "1": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 72688
+      },
+      {
+        "month": "Aug",
+        "price": 71390
+      },
+      {
+        "month": "Sep",
+        "price": 69443
+      },
+      {
+        "month": "Oct",
+        "price": 67496
+      },
+      {
+        "month": "Nov",
+        "price": 66198
+      },
+      {
+        "month": "Dec",
+        "price": 64900
+      }
+    ],
+    "retailers": {
+      "Amazon": 64900,
+      "Flipkart": 66198,
+      "Croma": 67496
+    }
+  },
+  "2": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 70559
+      },
+      {
+        "month": "Aug",
+        "price": 69299
+      },
+      {
+        "month": "Sep",
+        "price": 67409
+      },
+      {
+        "month": "Oct",
+        "price": 65519
+      },
+      {
+        "month": "Nov",
+        "price": 64259
+      },
+      {
+        "month": "Dec",
+        "price": 62999
+      }
+    ],
+    "retailers": {
+      "Amazon": 62999,
+      "Flipkart": 64259,
+      "Croma": 65519
+    }
+  },
+  "3": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 44799
+      },
+      {
+        "month": "Aug",
+        "price": 43999
+      },
+      {
+        "month": "Sep",
+        "price": 42799
+      },
+      {
+        "month": "Oct",
+        "price": 41599
+      },
+      {
+        "month": "Nov",
+        "price": 40799
+      },
+      {
+        "month": "Dec",
+        "price": 39999
+      }
+    ],
+    "retailers": {
+      "Amazon": 39999,
+      "Flipkart": 40799,
+      "Croma": 41599
+    }
+  },
+  "4": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 26879
+      },
+      {
+        "month": "Aug",
+        "price": 26399
+      },
+      {
+        "month": "Sep",
+        "price": 25679
+      },
+      {
+        "month": "Oct",
+        "price": 24959
+      },
+      {
+        "month": "Nov",
+        "price": 24479
+      },
+      {
+        "month": "Dec",
+        "price": 23999
+      }
+    ],
+    "retailers": {
+      "Amazon": 23999,
+      "Flipkart": 24479,
+      "Croma": 24959
+    }
+  },
+  "5": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 106288
+      },
+      {
+        "month": "Aug",
+        "price": 104390
+      },
+      {
+        "month": "Sep",
+        "price": 101543
+      },
+      {
+        "month": "Oct",
+        "price": 98696
+      },
+      {
+        "month": "Nov",
+        "price": 96798
+      },
+      {
+        "month": "Dec",
+        "price": 94900
+      }
+    ],
+    "retailers": {
+      "Amazon": 94900,
+      "Flipkart": 96798,
+      "Croma": 98696
+    }
+  },
+  "6": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 109760
+      },
+      {
+        "month": "Aug",
+        "price": 107800
+      },
+      {
+        "month": "Sep",
+        "price": 104860
+      },
+      {
+        "month": "Oct",
+        "price": 101920
+      },
+      {
+        "month": "Nov",
+        "price": 99960
+      },
+      {
+        "month": "Dec",
+        "price": 98000
+      }
+    ],
+    "retailers": {
+      "Amazon": 98000,
+      "Flipkart": 99960,
+      "Croma": 101920
+    }
+  },
+  "7": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 63829
+      },
+      {
+        "month": "Aug",
+        "price": 62689
+      },
+      {
+        "month": "Sep",
+        "price": 60979
+      },
+      {
+        "month": "Oct",
+        "price": 59270
+      },
+      {
+        "month": "Nov",
+        "price": 58130
+      },
+      {
+        "month": "Dec",
+        "price": 56990
+      }
+    ],
+    "retailers": {
+      "Amazon": 56990,
+      "Flipkart": 58130,
+      "Croma": 59270
+    }
+  },
+  "8": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 33589
+      },
+      {
+        "month": "Aug",
+        "price": 32989
+      },
+      {
+        "month": "Sep",
+        "price": 32089
+      },
+      {
+        "month": "Oct",
+        "price": 31190
+      },
+      {
+        "month": "Nov",
+        "price": 30590
+      },
+      {
+        "month": "Dec",
+        "price": 29990
+      }
+    ],
+    "retailers": {
+      "Amazon": 29990,
+      "Flipkart": 30590,
+      "Croma": 31190
+    }
+  },
+  "9": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 30128
+      },
+      {
+        "month": "Aug",
+        "price": 29590
+      },
+      {
+        "month": "Sep",
+        "price": 28783
+      },
+      {
+        "month": "Oct",
+        "price": 27976
+      },
+      {
+        "month": "Nov",
+        "price": 27438
+      },
+      {
+        "month": "Dec",
+        "price": 26900
+      }
+    ],
+    "retailers": {
+      "Amazon": 26900,
+      "Flipkart": 27438,
+      "Croma": 27976
+    }
+  },
+  "10": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 1679
+      },
+      {
+        "month": "Aug",
+        "price": 1649
+      },
+      {
+        "month": "Sep",
+        "price": 1604
+      },
+      {
+        "month": "Oct",
+        "price": 1559
+      },
+      {
+        "month": "Nov",
+        "price": 1529
+      },
+      {
+        "month": "Dec",
+        "price": 1499
+      }
+    ],
+    "retailers": {
+      "Amazon": 1499,
+      "Flipkart": 1529,
+      "Croma": 1559
+    }
+  },
+  "11": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 33488
+      },
+      {
+        "month": "Aug",
+        "price": 32890
+      },
+      {
+        "month": "Sep",
+        "price": 31993
+      },
+      {
+        "month": "Oct",
+        "price": 31096
+      },
+      {
+        "month": "Nov",
+        "price": 30498
+      },
+      {
+        "month": "Dec",
+        "price": 29900
+      }
+    ],
+    "retailers": {
+      "Amazon": 29900,
+      "Flipkart": 30498,
+      "Croma": 31096
+    }
+  },
+  "12": {
+    "verified": false,
+    "note": "Sample demo data",
+    "history": [
+      {
+        "month": "Jul",
+        "price": 27999
+      },
+      {
+        "month": "Aug",
+        "price": 27499
+      },
+      {
+        "month": "Sep",
+        "price": 26749
+      },
+      {
+        "month": "Oct",
+        "price": 25999
+      },
+      {
+        "month": "Nov",
+        "price": 25499
+      },
+      {
+        "month": "Dec",
+        "price": 24999
+      }
+    ],
+    "retailers": {
+      "Amazon": 24999,
+      "Flipkart": 25499,
+      "Croma": 25999
+    }
+  }
+}

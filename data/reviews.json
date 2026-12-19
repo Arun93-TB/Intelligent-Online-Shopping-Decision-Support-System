@@ -1,0 +1,197 @@
+[
+  {
+    "product_id": 1,
+    "user": "Customer 1",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 1,
+    "user": "Customer 2",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 1,
+    "user": "Customer 3",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 2,
+    "user": "Customer 1",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 2,
+    "user": "Customer 2",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 2,
+    "user": "Customer 3",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 3,
+    "user": "Customer 1",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 3,
+    "user": "Customer 2",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 3,
+    "user": "Customer 3",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 4,
+    "user": "Customer 1",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 4,
+    "user": "Customer 2",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 4,
+    "user": "Customer 3",
+    "text": "A bit expensive and the charger is not included."
+  },
+  {
+    "product_id": 4,
+    "user": "Customer 4",
+    "text": "A bit expensive and the charger is not included."
+  },
+  {
+    "product_id": 5,
+    "user": "Customer 1",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 5,
+    "user": "Customer 2",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 5,
+    "user": "Customer 3",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 6,
+    "user": "Customer 1",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 6,
+    "user": "Customer 2",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 6,
+    "user": "Customer 3",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 7,
+    "user": "Customer 1",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 7,
+    "user": "Customer 2",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 7,
+    "user": "Customer 3",
+    "text": "A bit expensive and the charger is not included."
+  },
+  {
+    "product_id": 7,
+    "user": "Customer 4",
+    "text": "Good overall but heating issue during heavy use."
+  },
+  {
+    "product_id": 8,
+    "user": "Customer 1",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 8,
+    "user": "Customer 2",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 8,
+    "user": "Customer 3",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 9,
+    "user": "Customer 1",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 9,
+    "user": "Customer 2",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 9,
+    "user": "Customer 3",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 10,
+    "user": "Customer 1",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 10,
+    "user": "Customer 2",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 10,
+    "user": "Customer 3",
+    "text": "A bit expensive and the charger is not included."
+  },
+  {
+    "product_id": 10,
+    "user": "Customer 4",
+    "text": "A bit expensive and the charger is not included."
+  },
+  {
+    "product_id": 11,
+    "user": "Customer 1",
+    "text": "Battery life is amazing and the display is beautiful."
+  },
+  {
+    "product_id": 11,
+    "user": "Customer 2",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 11,
+    "user": "Customer 3",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 12,
+    "user": "Customer 1",
+    "text": "Excellent performance and great value for money."
+  },
+  {
+    "product_id": 12,
+    "user": "Customer 2",
+    "text": "Build quality is superb, very happy with it."
+  },
+  {
+    "product_id": 12,
+    "user": "Customer 3",
+    "text": "Battery life is amazing and the display is beautiful."
+  }
+]
